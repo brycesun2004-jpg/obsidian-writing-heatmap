@@ -1,0 +1,9 @@
+{
+  "id": "local-writing-heatmap",
+  "name": "写作热力图",
+  "version": "1.5.0",
+  "minAppVersion": "1.5.0",
+  "description": "记录指定目录三端的每日新增字数，并在主页显示写作热力图、创作灵感捕捉看板与 Inbox 处理看板。",
+  "author": "Local",
+  "isDesktopOnly": false
+}
